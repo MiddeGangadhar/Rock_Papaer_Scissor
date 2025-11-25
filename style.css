@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee&display=swap');
+
+body {
+  height: 100%;
+  background-image: url(back2.jpg);
+  background-size: cover;
+  margin: 0;
+  padding: 0; 
+  overflow-x: hidden;
+  color: rgb(250, 253, 253);
+  font-family: "Bungee", sans-serif;
+  font-size: x-large;
+}
+.message {
+  margin-top: 2em;
+  text-align: center;
+  
+}
+.images {
+  margin-top: 15vh;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  text-align: center;
+  height: 150px;
+}
+.computer img,
+.player img {
+  width: 75%;
+}
+.shakeComputer {
+  animation: shakeComputer 0.8s linear;
+}
+.shakePlayer {
+  animation: shakePlayer 0.8s linear;
+}
+.points {
+  margin: 0.0em 0;
+  text-align: center;
+  color: rgb(251, 251, 245);
+}
+.computerPoints {
+  margin-left: 3em;
+}
+.playerPoints {
+  margin-right: 3em;
+}
+.options {
+  margin-top: 3em;
+  display: flex;
+  justify-content:space-evenly;
+}
+.options button {
+  background: none;
+  color: rgb(5, 5, 5);
+  border: 1px solid #fff;
+  padding: 1em 1em 1em 1em;
+  border-radius: 25px;
+  width: 150px;
+  white-space: nowrap;
+  cursor: pointer;
+  outline: none;
+  transition: 0.2s all linear;
+  font-family: "Bungee", sans-serif;
+  font-size: large;
+}
+.options button {
+  background-color: rgb(7, 252, 7);
+  border: 1px solid rgb(235, 40, 10);
+}
+  
+.options button:hover {
+  background-color: rgba(155, 143, 5, 0.96);
+  border: 1px solid rgb(186, 235, 9);
+}
+@keyframes shakeComputer {
+  0% {
+    transform: rotate(-30deg);
+  }
+  25% {
+    transform: rotate(30deg);
+  }
+  50% {
+    transform: rotate(-30deg);
+  }
+  75% {
+    transform: rotate(30deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+@keyframes shakePlayer {
+  0% {
+    transform: rotate(30deg);
+  }
+  25% {
+    transform: rotate(-30deg);
+  }
+  50% {
+    transform: rotate(30deg);
+  }
+  75% {
+    transform: rotate(-30deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
